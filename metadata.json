@@ -1,0 +1,7 @@
+{
+  "name": "Universal Invoice & Statement Pro",
+  "description": "A generic, highly customizable monthly statement and invoice generator with integrated AI image editing for branding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
